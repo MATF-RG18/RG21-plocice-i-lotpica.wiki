@@ -1,0 +1,1 @@
+Zaboravio sam da kacim ove reportove predhodnih nedelja, ali radjeno je ubacivanje loptice, kao i interakcija loptice sa plocicama, i mogucnost pomeranje kamere, sledece nedelje je modifikacija kamere i da se dodaje osvetljenje i struktura na predmete.
