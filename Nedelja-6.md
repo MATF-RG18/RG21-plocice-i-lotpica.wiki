@@ -1,0 +1,1 @@
+Programiranje racunar plocice i dodavanje skora za korisnika odnosno za racunar prilikom poena.
